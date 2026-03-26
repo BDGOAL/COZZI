@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COZZI ASIA 績效報告 - 2026年3月</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #34495e;
+            --accent: #e67e22;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --warning: #f1c40f;
+            --light: #f8f9fa;
+            --border: #dee2e6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--primary);
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary);
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        h1 { margin: 0; color: var(--primary); font-size: 28px; }
+        .report-date { color: #666; font-size: 0.9em; }
+
+        .summary-box {
+            background: #fff3cd;
+            border-left: 5px solid var(--warning);
+            padding: 15px;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+        }
+
+        section { margin-bottom: 40px; }
+        h2 { 
+            background: var(--light); 
+            padding: 10px 15px; 
+            border-left: 4px solid var(--primary);
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            background: white;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th { background-color: #fcfcfc; font-weight: 600; }
+
+        .trend-down { color: var(--danger); font-weight: bold; }
+        .trend-up { color: var(--success); font-weight: bold; }
+        .neutral { color: #888; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 6px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .badge-urgent { background: #ffdada; color: #cc0000; }
+        .badge-strategy { background: #d0ebff; color: #007bff; }
+
+        .insight-list { list-style: none; padding: 0; }
+        .insight-list li { margin-bottom: 10px; padding-left: 25px; position: relative; }
+        .insight-list li::before { content: '•'; position: absolute; left: 0; font-weight: bold; }
+
+        @media (max-width: 768px) {
+            .grid { grid-template-columns: 1fr; }
+            .container { padding: 20px; }
+            header { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div>
+            <h1>📊 COZZI ASIA 績效報告</h1>
+            <p class="report-date">報告期間：2026年3月1日 – 3月26日</p>
+        </div>
+        <div style="text-align: right;">
+            <p>對比期間：2026年2月1日 – 2月26日</p>
+        </div>
+    </header>
+
+    <div class="summary-box">
+        <strong>⚠️ 注意：</strong> 3月數據截至3月26日，仍有5天未計入。儘管如此，目前的趨勢顯示本月表現明顯弱於上月，營收缺口較大。
+    </div>
+
+    <section>
+        <h2>第一部分：整體營運表現</h2>
+        
+        <h3>💰 1. 營收與訂單指標</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>指標</th>
+                    <th>3月 (本期)</th>
+                    <th>2月 (對比期)</th>
+                    <th>變化</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>總銷售額</td>
+                    <td>HKD 574.6</td>
+                    <td>HKD 1,692.9</td>
+                    <td class="trend-down">▼ -66.1%</td>
+                </tr>
+                <tr>
+                    <td>訂單數量</td>
+                    <td>2</td>
+                    <td>4</td>
+                    <td class="trend-down">▼ -50%</td>
+                </tr>
+                <tr>
+                    <td>平均訂單價值 (AOV)</td>
+                    <td>HKD 287.3</td>
+                    <td>HKD 423.2</td>
+                    <td class="trend-down">▼ -32.1%</td>
+                </tr>
+                <tr>
+                    <td>新客戶數</td>
+                    <td>2</td>
+                    <td>4</td>
+                    <td class="trend-down">▼ -50%</td>
+                </tr>
+                <tr>
+                    <td>回購率</td>
+                    <td>0%</td>
+                    <td>0%</td>
+                    <td class="neutral">→ 持平</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="grid">
+            <div class="card">
+                <h3>📱 2. 流量來源 (Sessions)</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>來源</th>
+                            <th>3月</th>
+                            <th>2月</th>
+                            <th>變化</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Direct</td>
+                            <td>70</td>
+                            <td>84</td>
+                            <td class="trend-down">▼ -16.7%</td>
+                        </tr>
+                        <tr>
+                            <td>Search (Google)</td>
+                            <td>47</td>
+                            <td>42</td>
+                            <td class="trend-up">▲ +11.9%</td>
+                        </tr>
+                        <tr>
+                            <td>Social (IG/FB)</td>
+                            <td>10</td>
+                            <td>18</td>
+                            <td class="trend-down">▼ -44.4%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="card">
+                <h3>🛒 3. 轉化漏斗</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>指標</th>
+                            <th>3月</th>
+                            <th>2月</th>
+                            <th>變化</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>整體轉化率</td>
+                            <td>1.55%</td>
+                            <td>2.78%</td>
+                            <td class="trend-down">▼ -44.2%</td>
+                        </tr>
+                        <tr>
+                            <td>加入購物車率</td>
+                            <td>5.43%</td>
+                            <td>4.86%</td>
+                            <td class="trend-up">▲ +11.7%</td>
+                        </tr>
+                        <tr>
+                            <td>購物車放棄率</td>
+                            <td>75.0%</td>
+                            <td>69.2%</td>
+                            <td class="trend-down">▼ 惡化</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>第二部分：產品銷售分析</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>排名</th>
+                    <th>3月銷售產品 (Eau de Parfum)</th>
+                    <th>淨銷售量</th>
+                    <th>銷售額</th>
+                    <th>佔比</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>17:45 Golden Hour</td>
+                    <td>1</td>
+                    <td>HKD 287.3</td>
+                    <td>50%</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>23:33 Me Time</td>
+                    <td>1</td>
+                    <td>HKD 287.3</td>
+                    <td>50%</td>
+                </tr>
+            </tbody>
+        </table>
+        <p><em>* 註：2月熱銷的 Reed Diffuser 系列本月銷售額為 0。</em></p>
+    </section>
+
+    <section>
+        <h2>第三部分：洞察與建議</h2>
+        
+        <div class="grid">
+            <div class="card" style="border-top: 4px solid var(--success);">
+                <h3>✅ 正面表現</h3>
+                <ul class="insight-list">
+                    <li><strong>Google 搜尋效能優異：</strong> 貢獻 100% 營收，流量增長 12.5%。</li>
+                    <li><strong>產品吸引力仍在：</strong> 加入購物車率逆市上升至 5.43%。</li>
+                    <li><strong>桌面用戶意圖強：</strong> Desktop 流量大幅增加 30.8%。</li>
+                </ul>
+            </div>
+            <div class="card" style="border-top: 4px solid var(--danger);">
+                <h3>❌ 負面表現</h3>
+                <ul class="insight-list">
+                    <li><strong>社群流量崩盤：</strong> IG 流量跌幅達 43.8%，影響新客獲取。</li>
+                    <li><strong>結帳流失嚴重：</strong> 購物車放棄率升至 75%，需檢查流程。</li>
+                    <li><strong>產品集中度過高：</strong> 擴香瓶 (Diffuser) 系列本月零成交。</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px;">
+            <h3>🎯 核心行動方案</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th width="150">優先級</th>
+                        <th>任務清單</th>
+                        <th>預期目標</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="badge badge-urgent">🔥 緊急優先</span></td>
+                        <td><strong>重啟社交媒體：</strong> 針對 Instagram 增加每日發帖及限動。</td>
+                        <td>恢復 Mobile 流量與品牌熱度</td>
+                    </tr>
+                    <tr>
+                        <td><span class="badge badge-urgent">🔥 緊急優先</span></td>
+                        <td><strong>設置棄購郵件：</strong> 為 75% 的棄購用戶提供限時 9 折碼。</td>
+                        <td>直接挽回潛在訂單</td>
+                    </tr>
+                    <tr>
+                        <td><span class="badge badge-strategy">📅 短期優化</span></td>
+                        <td><strong>Diffuser 捆綁銷售：</strong> 推行「香水+擴香」套裝優惠。</td>
+                        <td>激活沉寂產品線</td>
+                    </tr>
+                    <tr>
+                        <td><span class="badge badge-strategy">📅 短期優化</span></td>
+                        <td><strong>追蹤歸因：</strong> 為所有廣告連結強制加上 UTM 參數。</td>
+                        <td>提升數據透明度</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer style="text-align: center; color: #888; font-size: 0.8em; margin-top: 50px; border-top: 1px solid var(--border); padding-top: 20px;">
+        COZZI ASIA 內部報告 - 僅供管理層參考
+    </footer>
+</div>
+
+</body>
+</html>
